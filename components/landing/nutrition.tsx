@@ -2,7 +2,6 @@ import Image from 'next/image'
 
 import { ButtonLink } from '@/components/landing/button-link'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import { ParallaxLayer } from '@/components/motion/parallax-layer'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import BlurText from '@/components/reactbits/BlurText'
@@ -33,17 +32,9 @@ export function Nutrition() {
           className="absolute inset-0 -z-10 bg-linear-to-b from-black/75 via-black/55 to-black/65"
         />
 
-        <AnimatedContent
-          trigger="scroll"
-          distance={18}
-          duration={0.8}
-          ease="power2.out"
-        >
-          <SectionLabel index={6}>Nutrition</SectionLabel>
-        </AnimatedContent>
         <SectionHeading
           text="Train all you like. The kitchen decides."
-          className="mt-7 max-w-[16ch] text-[clamp(2.5rem,4.6vw,3.5rem)] text-balance"
+          className="max-w-[16ch] text-[clamp(2.5rem,4.6vw,3.5rem)] text-balance"
         />
         <BlurText
           text="A Gymzi nutritionist reads your body type, your routine and your goal before they say a word about food. An ectomorph chasing size and an endomorph chasing fat loss do not get the same plan — and neither of you gets a generic PDF."

@@ -4,7 +4,6 @@ import { User, Users } from 'lucide-react'
 import { useState } from 'react'
 
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import BlurText from '@/components/reactbits/BlurText'
 import CountUp from '@/components/reactbits/CountUp'
@@ -25,13 +24,10 @@ export function GroupRates() {
       className="bg-background py-24 sm:py-32"
     >
       <div className="shell">
-        <SectionLabel index={5} center tone="light">
-          Group rates
-        </SectionLabel>
         <SectionHeading
           center
           text="You pay less. Your trainer earns more."
-          className="mx-auto mt-5 max-w-[13ch] text-[clamp(2.75rem,7.2vw,5.75rem)] leading-[0.98] text-balance"
+          className="mx-auto max-w-[13ch] text-[clamp(2.75rem,7.2vw,5.75rem)] leading-[0.98] text-balance"
         />
         <BlurText
           text="A group session is priced as its own thing — not a solo hour cut into pieces. Everyone pays less than they would training alone, and the coach takes home more for the same hour. That is why good trainers say yes to your friends."

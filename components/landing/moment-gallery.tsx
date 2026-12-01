@@ -6,7 +6,6 @@ import { useState } from 'react'
 
 import { ButtonLink } from '@/components/landing/button-link'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import { links } from '@/lib/site'
 
 const moments = [
@@ -54,12 +53,9 @@ export function MomentGallery() {
       <div className="shell">
         <div className="grid gap-x-14 gap-y-6 lg:grid-cols-[1fr_0.8fr] lg:items-end">
           <div>
-            <SectionLabel index={4} tone="light">
-              Find your moment
-            </SectionLabel>
             <SectionHeading
               text="There’s more than one way to feel good."
-              className="mt-5 max-w-[13ch] text-[clamp(2.5rem,5.5vw,4.625rem)] leading-[0.98] text-balance"
+              className="max-w-[13ch] text-[clamp(2.5rem,5.5vw,4.625rem)] leading-[0.98] text-balance"
             />
           </div>
           <p className="max-w-[31rem] text-[1.0625rem] leading-[1.4] font-medium text-pretty text-muted-foreground lg:justify-self-end lg:pb-1">

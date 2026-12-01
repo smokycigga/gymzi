@@ -2,7 +2,6 @@ import { BadgeCheck, IndianRupee, Layers, Star } from 'lucide-react'
 
 import { ButtonLink } from '@/components/landing/button-link'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import BlurText from '@/components/reactbits/BlurText'
 import ScrollVelocity from '@/components/reactbits/ScrollVelocity'
@@ -33,13 +32,10 @@ export function Trainers() {
       className="overflow-hidden bg-night pb-24 text-night-foreground sm:pb-32"
     >
       <div className="shell">
-        <SectionLabel index={3} center>
-          Trainers
-        </SectionLabel>
         <SectionHeading
           center
           text="Find someone who trains the way you want."
-          className="mx-auto mt-5 max-w-[13ch] text-[clamp(2.75rem,6vw,4.75rem)] text-balance"
+          className="mx-auto max-w-[13ch] text-[clamp(2.75rem,6vw,4.75rem)] text-balance"
         />
         <BlurText
           text="Every trainer on Gymzi is ID-verified, certified, and rated by people in your city — and priced per session, so nothing is locked in before you have met them."

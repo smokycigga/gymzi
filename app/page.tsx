@@ -1,5 +1,6 @@
 import { Events } from '@/components/landing/events'
 import { Formats } from '@/components/landing/formats'
+import { Faq } from '@/components/landing/faq'
 import { GroupRates } from '@/components/landing/group-rates'
 import { Gyms } from '@/components/landing/gyms'
 import { Hero } from '@/components/landing/hero'
@@ -26,6 +27,7 @@ export default function Page() {
         <Events />
         <Gyms />
         <Partners />
+        <Faq />
       </main>
       <SiteFooter />
     </>

@@ -2,7 +2,6 @@ import { ChevronDown } from 'lucide-react'
 
 import { ButtonLink } from '@/components/landing/button-link'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import { links, partners } from '@/lib/site'
 
@@ -14,12 +13,9 @@ export function Partners() {
       className="bg-background pb-24 sm:pb-32"
     >
       <div className="shell">
-        <SectionLabel index={9} tone="light">
-          Work with Gymzi
-        </SectionLabel>
         <SectionHeading
           text="Teach, consult or run a floor? Open your side."
-          className="mt-5 max-w-[16ch] text-[clamp(2.5rem,5.2vw,4.25rem)] text-balance"
+          className="max-w-[16ch] text-[clamp(2.5rem,5.2vw,4.25rem)] text-balance"
         />
 
         <AnimatedContent

@@ -7,7 +7,6 @@ import { useEffect, useRef, useState } from 'react'
 import { ButtonLink } from '@/components/landing/button-link'
 import { PhoneMock } from '@/components/landing/phone-mock'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import { links, steps } from '@/lib/site'
 import { cn } from '@/lib/utils'
@@ -74,13 +73,10 @@ export function HowItWorks() {
       className="bg-night pt-24 pb-24 text-night-foreground sm:pt-32"
     >
       <div className="shell">
-        <SectionLabel index={1} center>
-          How it works
-        </SectionLabel>
         <SectionHeading
           center
           text="From a goal to your first session in three steps."
-          className="mx-auto mt-5 max-w-[17ch] text-[clamp(2.75rem,7vw,6rem)] leading-[0.96] text-balance"
+          className="mx-auto max-w-[17ch] text-[clamp(2.75rem,7vw,6rem)] leading-[0.96] text-balance"
         />
       </div>
 
