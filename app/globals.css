@@ -144,34 +144,6 @@
   }
 }
 
-/* A short bar that keeps sliding down the hero's scroll rule. */
-@keyframes scroll-cue {
-  0% {
-    transform: translateY(-120%);
-    opacity: 0;
-  }
-  25% {
-    opacity: 1;
-  }
-  75% {
-    opacity: 1;
-  }
-  100% {
-    transform: translateY(320%);
-    opacity: 0;
-  }
-}
-
-.scroll-cue {
-  animation: scroll-cue 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .scroll-cue {
-    animation: none;
-  }
-}
-
 /* Native <details> cannot transition its height, so the panel is revealed with
    a short enter animation each time it opens. */
 @keyframes details-in {
@@ -350,10 +322,6 @@ details[open] > .details-panel {
 .event-card:hover .group,
 .event-card:focus-within .group {
   box-shadow: 0 18px 44px rgb(23 26 21 / 0.16);
-}
-
-.hero-callout {
-  background-image: linear-gradient(145deg, rgb(255 255 255 / 0.08), transparent 60%);
 }
 
 @media (prefers-reduced-motion: reduce) {

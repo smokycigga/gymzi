@@ -4,7 +4,6 @@ import Image from 'next/image'
 import { ButtonLink } from '@/components/landing/button-link'
 import { PinnedRail } from '@/components/landing/pinned-rail'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import BlurText from '@/components/reactbits/BlurText'
 import { formats, links } from '@/lib/site'
 
@@ -24,10 +23,9 @@ export function Formats() {
       header={
         <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
           <div>
-            <SectionLabel index={2}>Four ways to train</SectionLabel>
             <SectionHeading
               text="At home. Online. With your crew. Or at a gym."
-              className="mt-4 max-w-[15ch] text-[clamp(2.25rem,4vw,3.25rem)] text-balance"
+              className="max-w-[15ch] text-[clamp(2.25rem,4vw,3.25rem)] text-balance"
             />
           </div>
           <div className="lg:justify-self-end">

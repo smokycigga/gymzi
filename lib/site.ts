@@ -16,6 +16,8 @@ export const sectionNav = [
   { label: 'Trainers', href: '#trainers' },
   { label: 'Nutrition', href: '#nutrition' },
   { label: 'How it works', href: '#how-it-works' },
+  { label: 'Find your fit', href: '#training-paths' },
+  { label: 'FAQs', href: '#faq' },
   { label: 'Events', href: '#events' },
   { label: 'Gyms', href: '#gyms' },
   { label: 'Work with us', href: '#work-with-us' },

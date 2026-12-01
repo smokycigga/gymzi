@@ -2,7 +2,6 @@ import { Check, Hammer } from 'lucide-react'
 
 import { ButtonLink } from '@/components/landing/button-link'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import BlurText from '@/components/reactbits/BlurText'
 import { LiquidArt } from '@/components/ui/liquid-art'
@@ -14,12 +13,9 @@ export function Gyms() {
       <div className="shell">
         <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
           <div>
-            <SectionLabel index={8} tone="light">
-              Gyms
-            </SectionLabel>
             <SectionHeading
               text="Gym listings are what we are building next."
-              className="mt-5 max-w-[15ch] text-[clamp(2.5rem,5.2vw,4.25rem)] text-balance"
+              className="max-w-[15ch] text-[clamp(2.5rem,5.2vw,4.25rem)] text-balance"
             />
           </div>
           <BlurText

@@ -2,7 +2,6 @@ import Image from 'next/image'
 
 import { ButtonLink } from '@/components/landing/button-link'
 import { SectionHeading } from '@/components/landing/section-heading'
-import { SectionLabel } from '@/components/landing/section-label'
 import { Rail } from '@/components/landing/rail'
 import AnimatedContent from '@/components/reactbits/AnimatedContent'
 import BlurText from '@/components/reactbits/BlurText'
@@ -16,13 +15,10 @@ export function Events() {
       className="bg-background py-24 sm:py-32"
     >
       <div className="shell">
-        <SectionLabel index={7} center tone="light">
-          Events
-        </SectionLabel>
         <SectionHeading
           center
           text="Some weeks you want a crowd."
-          className="mx-auto mt-5 max-w-[13ch] text-[clamp(2.75rem,7.2vw,5.75rem)] leading-[0.98] text-balance"
+          className="mx-auto max-w-[13ch] text-[clamp(2.75rem,7.2vw,5.75rem)] leading-[0.98] text-balance"
         />
         <BlurText
           text="Bootcamps, runs, workshops and studio nights posted by trainers and gyms in your city. Turn up alone, leave with people."
