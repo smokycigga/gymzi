@@ -16,7 +16,7 @@ export function Events() {
       className="bg-background py-24 sm:py-32"
     >
       <div className="shell">
-        <SectionLabel index={6} center tone="light">
+        <SectionLabel index={7} center tone="light">
           Events
         </SectionLabel>
         <SectionHeading
@@ -60,7 +60,7 @@ export function Events() {
           {events.map((event) => (
             <li
               key={event.tag}
-              className="flex w-[min(20rem,78vw)] shrink-0 snap-start flex-col transition-transform duration-500 ease-out hover:-translate-y-1.5 lg:w-auto lg:min-w-0 lg:flex-1"
+              className="event-card flex w-[min(20rem,78vw)] shrink-0 snap-start flex-col transition-transform duration-500 ease-out hover:-translate-y-1.5 lg:w-auto lg:min-w-0 lg:flex-1"
             >
               <div className="group relative isolate flex aspect-square flex-col justify-end overflow-hidden rounded-[1.75rem] bg-graphite p-6 text-white">
                 <Image

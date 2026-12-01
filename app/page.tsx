@@ -6,6 +6,7 @@ import { Hero } from '@/components/landing/hero'
 import { HowItWorks } from '@/components/landing/how-it-works'
 import { Nutrition } from '@/components/landing/nutrition'
 import { Partners } from '@/components/landing/partners'
+import { MomentGallery } from '@/components/landing/moment-gallery'
 import { SiteFooter } from '@/components/landing/site-footer'
 import { SiteHeader } from '@/components/landing/site-header'
 import { Trainers } from '@/components/landing/trainers'
@@ -19,6 +20,7 @@ export default function Page() {
         <HowItWorks />
         <Formats />
         <Trainers />
+        <MomentGallery />
         <GroupRates />
         <Nutrition />
         <Events />

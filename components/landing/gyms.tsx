@@ -14,7 +14,7 @@ export function Gyms() {
       <div className="shell">
         <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
           <div>
-            <SectionLabel index={7} tone="light">
+            <SectionLabel index={8} tone="light">
               Gyms
             </SectionLabel>
             <SectionHeading

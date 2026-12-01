@@ -39,7 +39,7 @@ export function Nutrition() {
           duration={0.8}
           ease="power2.out"
         >
-          <SectionLabel index={5}>Nutrition</SectionLabel>
+          <SectionLabel index={6}>Nutrition</SectionLabel>
         </AnimatedContent>
         <SectionHeading
           text="Train all you like. The kitchen decides."

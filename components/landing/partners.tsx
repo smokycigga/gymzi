@@ -14,7 +14,7 @@ export function Partners() {
       className="bg-background pb-24 sm:pb-32"
     >
       <div className="shell">
-        <SectionLabel index={8} tone="light">
+        <SectionLabel index={9} tone="light">
           Work with Gymzi
         </SectionLabel>
         <SectionHeading
