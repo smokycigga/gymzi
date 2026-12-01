@@ -56,7 +56,7 @@ export function Formats() {
         return (
           <li
             key={format.title}
-            className="group relative isolate flex h-[25rem] w-[min(86vw,25rem)] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[2rem] bg-graphite p-7 sm:h-[30rem] sm:p-10 lg:h-auto lg:w-[34rem] xl:w-[38rem]"
+            className="format-card group relative isolate flex h-[25rem] w-[min(86vw,25rem)] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[2rem] bg-graphite p-7 sm:h-[30rem] sm:p-10 lg:h-auto lg:w-[34rem] xl:w-[38rem]"
           >
             <Image
               src={format.image || '/placeholder.svg'}

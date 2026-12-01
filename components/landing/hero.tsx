@@ -52,6 +52,28 @@ export function Hero() {
       />
       <div aria-hidden="true" className="bg-hero-tint absolute inset-0 -z-10" />
 
+      <motion.aside
+        aria-label="Train your way: at home, online, or with your crew"
+        className="hero-callout absolute top-[42%] right-[max(2.5rem,calc((100vw-82.5rem)/2+2.5rem))] hidden max-w-[16rem] rounded-[1.25rem] border border-white/20 bg-black/30 p-5 text-white shadow-2xl backdrop-blur-xl lg:block"
+        animate={reduced ? undefined : { y: [0, -9, 0] }}
+        transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+      >
+        <div className="flex items-center gap-2 text-[0.6875rem] font-semibold tracking-[0.18em] text-brand uppercase">
+          <BadgeCheck className="size-4" aria-hidden="true" />
+          Your week, your way
+        </div>
+        <p className="type-display mt-4 text-[1.5rem] leading-[1.05] text-balance">
+          Training that fits real life.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-2 text-[0.6875rem] text-white/80">
+          {['At home', 'Online', 'Together'].map((format) => (
+            <span key={format} className="rounded-full border border-white/20 px-2.5 py-1">
+              {format}
+            </span>
+          ))}
+        </div>
+      </motion.aside>
+
       <motion.div
         className="mx-auto w-full max-w-[62rem] px-6 pt-44 pb-20 sm:px-10 sm:pb-28"
         style={reduced ? undefined : { opacity, y }}
