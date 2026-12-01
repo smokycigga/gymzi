@@ -9,7 +9,6 @@ import { Nutrition } from '@/components/landing/nutrition'
 import { Partners } from '@/components/landing/partners'
 import { MomentGallery } from '@/components/landing/moment-gallery'
 import { SiteFooter } from '@/components/landing/site-footer'
-import { TrainingPaths } from '@/components/landing/training-paths'
 import { SiteHeader } from '@/components/landing/site-header'
 import { Trainers } from '@/components/landing/trainers'
 
@@ -23,7 +22,6 @@ export default function Page() {
         <Formats />
         <Trainers />
         <MomentGallery />
-        <TrainingPaths />
         <GroupRates />
         <Nutrition />
         <Events />
