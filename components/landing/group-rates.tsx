@@ -25,7 +25,7 @@ export function GroupRates() {
       className="bg-background py-24 sm:py-32"
     >
       <div className="shell">
-        <SectionLabel index={4} center tone="light">
+        <SectionLabel index={5} center tone="light">
           Group rates
         </SectionLabel>
         <SectionHeading

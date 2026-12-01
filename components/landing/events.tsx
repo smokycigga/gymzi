@@ -16,7 +16,7 @@ export function Events() {
       className="bg-background py-24 sm:py-32"
     >
       <div className="shell">
-        <SectionLabel index={6} center tone="light">
+        <SectionLabel index={7} center tone="light">
           Events
         </SectionLabel>
         <SectionHeading
