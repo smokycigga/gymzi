@@ -1,0 +1,31 @@
+import { Events } from '@/components/landing/events'
+import { Formats } from '@/components/landing/formats'
+import { GroupRates } from '@/components/landing/group-rates'
+import { Gyms } from '@/components/landing/gyms'
+import { Hero } from '@/components/landing/hero'
+import { HowItWorks } from '@/components/landing/how-it-works'
+import { Nutrition } from '@/components/landing/nutrition'
+import { Partners } from '@/components/landing/partners'
+import { SiteFooter } from '@/components/landing/site-footer'
+import { SiteHeader } from '@/components/landing/site-header'
+import { Trainers } from '@/components/landing/trainers'
+
+export default function Page() {
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        <Hero />
+        <HowItWorks />
+        <Formats />
+        <Trainers />
+        <GroupRates />
+        <Nutrition />
+        <Events />
+        <Gyms />
+        <Partners />
+      </main>
+      <SiteFooter />
+    </>
+  )
+}
